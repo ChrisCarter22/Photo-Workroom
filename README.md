@@ -1,2 +1,60 @@
-# Photo-Workroom
-A high-speed photo management and culling application developed by Chris Carter Media. Built for sports photographers, photojournalists, and event shooters, letting you browse large batches of raw and JPEG files almost instantaneously without waiting for slow catalog imports or full raw.
+# Photo Workroom
+
+Photo Workroom is a desktop app for sports photographers, photojournalists and event shooters who have to cull, caption and deliver a shoot on deadline. Open a card or a folder of RAW and JPEG files, mark the keepers, write the IPTC captions and send the pictures out, in one window and without importing into a catalog first.
+
+![The contact sheet in Photo Workroom](docs/images/contact-sheet.png)
+
+## Download
+
+Get the installer for your computer from the [latest release](../../releases/latest).
+
+| | Installer | Requires |
+| --- | --- | --- |
+| Mac | `Photo-Workroom-<version>-mac.pkg` | macOS 13.3 (Ventura) or later, Apple silicon |
+| Windows | `Photo-Workroom-<version>-windows-x64.exe` | Windows 10 version 22H2 or later, or Windows 11; 64-bit (x64) |
+
+Intel Macs are not supported. Activation and updates need an internet connection.
+
+Both installers are step-by-step wizards. Follow [Installing on a Mac](docs/installing-macos.md) or [Installing on Windows](docs/installing-windows.md), then [Getting started](docs/getting-started.md). Once installed, the app finds new versions on this page and installs them for you. See [Updates](docs/updates.md).
+
+## What you can do
+
+**Cull.** Tag photos with `T`, give them 1 to 5 stars and one of eight color classes, and rotate them. The marks are saved in the photo's metadata, or in the sidecar file next to a RAW, so they are still there when you reopen the folder.
+
+**Cull automatically.** Auto Cull sorts a folder into Rejects, Review, Keepers and Best by checking focus, eyes, exposure, misfires and documents. Pick one of eight types of photography and one of three strictness levels. Checking changes nothing. You choose what to apply.
+
+**Caption.** Edit headline, caption, keywords and credit in IPTC Info, fill them from a metadata template, and move to the next photo with Save and Next. Code Replacements turn a short code such as `/fcc/` into longer text, such as a full team name, as you type.
+
+**Ingest.** Copy from cards and folders to a primary destination and an optional second one. Each copy is checked against the original. A card you have ingested before gives up only its new photos. Rename with templates such as `Job_{seqn}`, apply a metadata template on the way, and optionally erase verified files from the card.
+
+**Receive.** Live Ingest watches folders and files each photo the moment it has fully arrived. Host FTP lets cameras and phones on your network send photos straight to your computer, one login and one folder per photographer.
+
+**Find.** Sort and filter by stars, color class, tag and metadata, and search by file name, caption or keyword. The Organizer searches photos from many folders and drives as one library.
+
+**Deliver.** Export web galleries, metadata lists and Google Earth files. Upload by FTP, SFTP or Amazon S3, or send to services such as Dropbox, SmugMug and Zenfolio. Save resized JPEG, TIFF, PSD or WebP copies. Print contact sheets or proofs, and run a slide show.
+
+**Set up your workspace.** Darkroom lays the app out as dockable panels. Save the arrangement as a layout, choose from four themes, and turn on reduced motion, increased contrast or a denser layout.
+
+The [feature overview](docs/features.md) describes each of these.
+
+![IPTC Info: field list, form and photo](docs/images/iptc-info.png)
+
+## Alpha status
+
+Photo Workroom is in alpha. Builds change often and some features are unfinished.
+
+- **Hardware survey.** On first launch, and once for each new version, the app offers to send a one-time report of your computer: operating system, processor, memory, graphics, display, disk and VR headset. You see the values before anything is sent. The report carries the name on your license, so it is not anonymous. Choose No Thanks to send nothing.
+- **Crash reports.** If the app quits unexpectedly, the next launch sends a crash report with the name on your license. Alpha builds do this whether or not you take the survey. A report holds a snapshot of the app's memory at the moment of the crash and the end of its log. Either can contain details of what you had open.
+
+Photo Workroom writes metadata into your files. Keep a backup of anything you cannot replace.
+
+## Help
+
+- Questions and fixes: [FAQ and troubleshooting](docs/faq.md)
+- Reporting a problem or requesting a feature: [Support](SUPPORT.md)
+- Reporting a security problem: [Security policy](SECURITY.md)
+- What changed in each build: [Changelog](CHANGELOG.md)
+
+## License
+
+Photo Workroom is proprietary software. Copyright (c) 2026 Chris Carter. All rights reserved. The license for using the app is the agreement shown in the installer. This repository holds installers, documentation and release notes only.

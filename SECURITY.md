@@ -8,6 +8,8 @@ Report it privately. Do not open a public issue.
 2. Choose **Report a vulnerability**.
 3. Describe the problem, the version and platform you tested, and how to reproduce it.
 
+If you cannot use that route, email [contact+pw@chriscartermedia.com](mailto:contact+pw@chriscartermedia.com) with the subject "Security". Send the same details. Do not open a public issue either way.
+
 Do not include your license key, and do not test against computers or accounts you do not own.
 
 ## Supported versions

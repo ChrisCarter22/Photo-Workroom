@@ -34,7 +34,7 @@ It appears when something on your network first connects, such as a camera sendi
 ## License and activation
 
 **My license key will not activate.**
-Activation needs an internet connection. Check that you pasted the whole key with no extra spaces. If it still fails, contact support with the message the license window shows. Do not post your key publicly. See [Support](../SUPPORT.md).
+Activation needs an internet connection. Check that you pasted the whole key with no extra spaces. If it still fails, email [contact+pw@chriscartermedia.com](mailto:contact+pw@chriscartermedia.com) with the message the license window shows. Do not post your key publicly. See [Support](../SUPPORT.md).
 
 ## Cards, ingest and receiving photos
 

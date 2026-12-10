@@ -51,10 +51,10 @@ Photo Workroom writes metadata into your files. Keep a backup of anything you ca
 ## Help
 
 - Questions and fixes: [FAQ and troubleshooting](docs/faq.md)
-- Reporting a problem or requesting a feature: [Support](SUPPORT.md)
+- Reporting a problem or requesting a feature: [open an issue](../../issues/new/choose) or email [contact+pw@chriscartermedia.com](mailto:contact+pw@chriscartermedia.com). See [Support](SUPPORT.md).
 - Reporting a security problem: [Security policy](SECURITY.md)
 - What changed in each build: [Changelog](CHANGELOG.md)
 
 ## License
 
-Photo Workroom is proprietary software. Copyright (c) 2026 Chris Carter. All rights reserved. The license for using the app is the agreement shown in the installer. This repository holds installers, documentation and release notes only.
+Photo Workroom is proprietary software. Copyright (c) 2026 Chris Carter Media. All rights reserved. The software may be used only under the license agreement shown in its installer. The documentation and images in this repository are covered by the same notice. See [LICENSE](LICENSE).

@@ -27,13 +27,13 @@ Both installers are step-by-step wizards. Follow [Installing on a Mac](docs/inst
 
 **Cull automatically.** Auto Cull sorts a folder into Rejects, Review, Keepers and Best by checking focus, eyes, exposure, misfires and documents. Pick one of eight types of photography and one of three strictness levels. Checking changes nothing. You choose what to apply.
 
-![Auto Cull results beside the contact sheet](docs/images/auto-cull.png)
-
-**Caption.** Edit headline, caption, keywords and credit in IPTC Info, fill them from a metadata template, and move to the next photo with Save and Next. Code Replacements turn a short code such as `/fcc/` into longer text, such as a full team name, as you type.
-
-![IPTC Info: field list, form and photo](docs/images/iptc-info.png)
+**Type less.** Code Replacements turn a short code such as `/fcc/` into longer text, such as a full team name, as you type. Keep a roster of players and teams, and type the code instead of the name.
 
 ![Code Replacements: a team roster with codes](docs/images/code-replacements.png)
+
+**Caption.** Edit headline, caption, keywords and credit in IPTC Info, fill them from a metadata template, and move to the next photo with Save and Next.
+
+![IPTC Info: field list, form and photo](docs/images/iptc-info.png)
 
 **Ingest.** Copy from cards and folders to a primary destination and an optional second one. Each copy is checked against the original. A card you have ingested before gives up only its new photos. Rename with templates such as `Job_{seqn}`, apply a metadata template on the way, and optionally erase verified files from the card.
 

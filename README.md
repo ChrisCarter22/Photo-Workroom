@@ -43,7 +43,7 @@ The [feature overview](docs/features.md) describes each of these.
 
 Photo Workroom is in alpha. Builds change often and some features are unfinished.
 
-- **Hardware survey.** On first launch, and once for each new version, the app offers to send a one-time report of your computer: operating system, processor, memory, graphics, display, disk and VR headset. You see the values before anything is sent. The report carries the name on your license, so it is not anonymous. Choose No Thanks to send nothing.
+- **Hardware survey.** On first launch, and once for each new version, the app offers to send a one-time report of your computer's hardware, so performance work can target the machines people actually use. It covers the operating system, the processor (core layout and instruction sets), memory, graphics (graphics memory, driver and renderer), the drive (type and connection), the display (resolution, scaling and HDR), the network link type and the power mode. It includes no serial numbers, device names, file paths or network addresses. You see the values before anything is sent. The report carries the name on your license, so it is not anonymous. Choose No Thanks to send nothing.
 - **Crash reports.** If the app quits unexpectedly, the next launch sends a crash report with the name on your license. Alpha builds do this whether or not you take the survey. A report holds a snapshot of the app's memory at the moment of the crash and the end of its log. Either can contain details of what you had open.
 
 Photo Workroom writes metadata into your files. Keep a backup of anything you cannot replace.

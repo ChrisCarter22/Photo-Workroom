@@ -103,7 +103,7 @@ Choose **File > Manage Settings > Reset All Settings**.
 ## Alpha data collection
 
 **What does the hardware survey send?**
-One report of your operating system, processor, memory, graphics, display, disk and VR headset, with the name on your license. You see the values before you choose **Send**. See [Alpha status](../README.md#alpha-status).
+One report of your operating system, processor (core layout and instruction sets), memory, graphics (graphics memory, driver and renderer), drive (type and connection), display (resolution, scaling and HDR), network link type and power mode, with the name on your license. It includes no serial numbers, device names, file paths or network addresses. You see the values before you choose **Send**. See [Alpha status](../README.md#alpha-status).
 
 **Can I turn crash reports off?**
 Not in alpha builds. They send a crash report with the name on your license whether or not you take the survey. There is no setting for it. If that is a problem for you, wait for a later build.

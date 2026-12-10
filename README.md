@@ -1,8 +1,8 @@
 # Photo Workroom
 
-Photo Workroom is a desktop app for sports photographers, photojournalists and event shooters who have to cull, caption and deliver a shoot on deadline. Open a card or a folder of RAW and JPEG files, mark the keepers, write the IPTC captions and send the pictures out, in one window and without importing into a catalog first.
+![Photo Workroom: a contact sheet of a weekend shoot](docs/images/readme-banner.png)
 
-![The contact sheet in Photo Workroom](docs/images/contact-sheet.png)
+Photo Workroom is a desktop app for sports photographers, photojournalists and event shooters who have to cull, caption and deliver a shoot on deadline. Open a card or a folder of RAW and JPEG files, mark the keepers, write the IPTC captions and send the pictures out, in one window and without importing into a catalog first.
 
 ## Download
 
@@ -21,23 +21,39 @@ Both installers are step-by-step wizards. Follow [Installing on a Mac](docs/inst
 
 **Cull.** Tag photos with `T`, give them 1 to 5 stars and one of eight color classes, and rotate them. The marks are saved in the photo's metadata, or in the sidecar file next to a RAW, so they are still there when you reopen the folder.
 
+![The contact sheet with stars and color classes, in the dark theme](docs/images/contact-sheet-dark.png)
+
+![Preview with the filmstrip and control panel](docs/images/preview.png)
+
 **Cull automatically.** Auto Cull sorts a folder into Rejects, Review, Keepers and Best by checking focus, eyes, exposure, misfires and documents. Pick one of eight types of photography and one of three strictness levels. Checking changes nothing. You choose what to apply.
+
+![Auto Cull results beside the contact sheet](docs/images/auto-cull.png)
 
 **Caption.** Edit headline, caption, keywords and credit in IPTC Info, fill them from a metadata template, and move to the next photo with Save and Next. Code Replacements turn a short code such as `/fcc/` into longer text, such as a full team name, as you type.
 
+![IPTC Info: field list, form and photo](docs/images/iptc-info.png)
+
+![Code Replacements: a team roster with codes](docs/images/code-replacements.png)
+
 **Ingest.** Copy from cards and folders to a primary destination and an optional second one. Each copy is checked against the original. A card you have ingested before gives up only its new photos. Rename with templates such as `Job_{seqn}`, apply a metadata template on the way, and optionally erase verified files from the card.
+
+![The Ingest window](docs/images/ingest.png)
 
 **Receive.** Live Ingest watches folders and files each photo the moment it has fully arrived. Host FTP lets cameras and phones on your network send photos straight to your computer, one login and one folder per photographer.
 
 **Find.** Sort and filter by stars, color class, tag and metadata, and search by file name, caption or keyword. The Organizer searches photos from many folders and drives as one library.
 
+![The Organizer browsing the shoot by rating](docs/images/organizer.png)
+
 **Deliver.** Export web galleries, metadata lists and Google Earth files. Upload by FTP, SFTP or Amazon S3, or send to services such as Dropbox, SmugMug and Zenfolio. Save resized JPEG, TIFF, PSD or WebP copies. Print contact sheets or proofs, and run a slide show.
 
 **Set up your workspace.** Darkroom lays the app out as dockable panels. Save the arrangement as a layout, choose from four themes, and turn on reduced motion, increased contrast or a denser layout.
 
-The [feature overview](docs/features.md) describes each of these.
+![The contact sheet in the light theme](docs/images/contact-sheet-light.png)
 
-![IPTC Info: field list, form and photo](docs/images/iptc-info.png)
+The example photos in these pictures are CC0. Credits are in [PHOTO-CREDITS.md](PHOTO-CREDITS.md).
+
+The [feature overview](docs/features.md) describes each of these.
 
 ## Alpha status
 

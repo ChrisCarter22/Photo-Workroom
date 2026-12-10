@@ -30,7 +30,7 @@ Photo Workroom opens these formats: DNG, CR2, CR3, NEF, NRW, ARW, RAF, ORF, RW2,
 
 ## Cull
 
-![The contact sheet with stars, color classes and tags](images/contact-sheet.png)
+![The contact sheet with stars, color classes and tags](images/contact-sheet-dark.png)
 
 Each photo carries three marks that do not affect one another.
 
@@ -145,8 +145,6 @@ Deliver jobs act on the selected photos and run as chores.
 
 Darkroom is how the app is laid out and how it looks.
 
-![The Medium theme](images/contact-sheet-medium.png)
-
 ![The Light theme](images/contact-sheet-light.png)
 
 - **Tool windows.** Favorites, Explorer, Network, Organizer, Codes, Auto Cull, Chore, EXIF Data and others sit around the contact sheet in six places: two on the left, two along the bottom and two on the right. The bars at the window edges hold an icon for each. Drag a tool window by its icon or title row to move it.
@@ -155,5 +153,3 @@ Darkroom is how the app is laid out and how it looks.
 - **Themes.** Dark, Medium, Light, or Match the system.
 - **Appearance and accessibility.** In Settings > Appearance & Behavior > Accessibility, under Interface: Frosted glass, Reduce motion, Increase contrast and Control density (Default or Compact).
 - **Hover icons.** Toolbar and tool-window icons animate when the pointer is over them.
-
-![The Accessibility settings](images/settings-appearance.png)

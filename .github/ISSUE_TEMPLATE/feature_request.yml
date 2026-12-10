@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest something Photo Workroom should do.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: What are you trying to do?
+      description: Describe the job, not the feature. For example, "send a selects folder to an editor before the card is full".
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: The steps you take now, in Photo Workroom or elsewhere, and where they cost you time.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to happen?
+  - type: input
+    id: kind
+    attributes:
+      label: Kind of work
+      description: Sports, news, events or something else.

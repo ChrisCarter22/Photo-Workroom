@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/ChrisCarter22/Photo-Workroom/security/advisories/new
+    about: Report vulnerabilities privately. Do not open a public issue.
+  - name: FAQ and troubleshooting
+    url: https://github.com/ChrisCarter22/Photo-Workroom/blob/main/docs/faq.md
+    about: Answers to common install, ingest and update questions.

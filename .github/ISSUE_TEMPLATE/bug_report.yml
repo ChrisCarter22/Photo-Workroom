@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in Photo Workroom does not work as described.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Leave out your license key and any file names from private jobs.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: From Help > About Photo Workroom.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Mac (Apple silicon)
+        - Windows (x64)
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system version
+      placeholder: "macOS 15.2 or Windows 11 23H2"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Number each step. Say what you opened, clicked and typed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Include the exact text of any message.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Choose Help > Reveal Support Data, then paste the contents of recent.log, or attach that file. Do not attach other files from that folder.

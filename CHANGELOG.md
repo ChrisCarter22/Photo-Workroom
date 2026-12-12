@@ -2,7 +2,18 @@
 
 Each release on the [Releases](../../releases) page carries its own notes. This file keeps them in one place, newest first. Versions use [semantic versioning](https://semver.org).
 
-## Unreleased
+## 2026.12.306-alpha
+
+First update to the alpha.
+
+### Fixed
+
+- Closing the app while a chore is running no longer hangs or crashes. Rating changes that had not finished are finished the next time you open the app.
+- Preview and Info are locked only for the files a chore is changing. Rating, tagging and colour labels are never held up.
+- The main window, Preview and Info paint faster.
+- The manual pages match the menus.
+
+## 2026.12.234-alpha
 
 First public alpha.
 

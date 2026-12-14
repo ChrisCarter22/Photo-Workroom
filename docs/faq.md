@@ -11,7 +11,7 @@
 ## Installing
 
 **macOS says the installer cannot be opened or verified.**
-The download is damaged or was not made by this project. Delete it and download `Photo-Workroom-2026.12.412-alpha-mac.pkg` again from the [latest release](../../../releases/latest).
+The download is damaged or was not made by this project. Delete it and download `Photo-Workroom-2026.12.413-alpha-mac.pkg` again from the [latest release](../../../releases/latest).
 
 **The Mac installer asks for a password.**
 That is the administrator approval for installing into `Applications`. It happens once, in the installer. Photo Workroom never asks for an administrator password afterward.

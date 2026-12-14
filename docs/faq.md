@@ -11,19 +11,19 @@
 ## Installing
 
 **macOS says the installer cannot be opened or verified.**
-The download is damaged or was not made by this project. Delete it and download `Photo-Workroom-<version>-mac.pkg` again from the [latest release](../../../releases/latest).
+The download is damaged or was not made by this project. Delete it and download `Photo-Workroom-2026.12.406-alpha-mac.pkg` again from the [latest release](../../../releases/latest).
 
 **The Mac installer asks for a password.**
 That is the administrator approval for installing into `Applications`. It happens once, in the installer. Photo Workroom never asks for an administrator password afterward.
 
 **The installer says it cannot install on this Mac.**
-Photo Workroom needs macOS 13.3 or later on an Apple silicon Mac. Intel Macs are not supported. Check under Apple menu > About This Mac.
+Photo Workroom needs macOS 13.4 or later on an Apple silicon Mac. Intel Macs are not supported. Check under Apple menu > About This Mac.
 
 **The Windows installer does not start, or reports an unsupported version.**
 Photo Workroom needs 64-bit Windows 10 version 22H2 (build 19045) or later, or Windows 11. Check under Settings > System > About.
 
 **Windows shows a SmartScreen warning.**
-Make sure the file came from this repository's Releases page. Then choose **More info** and **Run anyway**.
+The Windows installer is not signed yet, so Windows reports an unknown publisher. Make sure the file came from this repository's Releases page. Then choose **More info** and **Run anyway**.
 
 **I do not have administrator rights on Windows.**
 Choose **Install for me only** when the installer asks who the program is for. It needs no administrator approval. Leave the camera option unticked, because adding the firewall rule needs approval.

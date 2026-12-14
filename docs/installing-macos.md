@@ -5,12 +5,12 @@ Photo Workroom installs through a standard macOS installer package. This takes a
 ## Before you start
 
 - A Mac with Apple silicon (M1 or later). Intel Macs are not supported.
-- macOS 13.3 (Ventura) or later. To check, choose Apple menu > About This Mac.
+- macOS 13.4 (Ventura) or later. To check, choose Apple menu > About This Mac.
 - Your license key, ready to paste in on first launch.
 
 ## Install
 
-1. Open the [latest release](../../../releases/latest) and download `Photo-Workroom-<version>-mac.pkg` from the Assets list.
+1. Open the [latest release](../../../releases/latest) and download `Photo-Workroom-2026.12.406-alpha-mac.pkg` from the Assets list.
 2. Double-click the file. macOS Installer opens.
 3. Choose **Continue** on the introduction page.
 4. Read the license and choose **Continue**, then **Agree**.

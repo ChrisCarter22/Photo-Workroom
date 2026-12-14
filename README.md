@@ -6,14 +6,14 @@ Photo Workroom is a desktop app for sports photographers, photojournalists and e
 
 ## Download
 
-Get the installer for your computer from the [latest release](../../releases/latest).
+Open the [latest release](../../releases/latest) and, under **Assets**, download the one file for your computer:
 
-| | Installer | Requires |
+| Your computer | Download the file whose name | Requires |
 | --- | --- | --- |
-| Mac | `Photo-Workroom-<version>-mac.pkg` | macOS 13.3 (Ventura) or later, Apple silicon |
-| Windows | `Photo-Workroom-<version>-windows-x64.exe` | Windows 10 version 22H2 or later, or Windows 11; 64-bit (x64) |
+| A Mac | ends in **mac.pkg**: `Photo-Workroom-2026.12.406-alpha-mac.pkg` | macOS 13.4 (Ventura) or later, Apple silicon |
+| A Windows PC | ends in **windows-x64.exe**: `Photo-Workroom-2026.12.406-alpha-windows-x64.exe` | Windows 10 version 22H2 or later, or Windows 11; 64-bit (x64) |
 
-Intel Macs are not supported. Activation and updates need an internet connection.
+The other files on the release page are used by the app's own updater; you do not need them. Intel Macs are not supported. Activation and updates need an internet connection.
 
 Both installers are step-by-step wizards. Follow [Installing on a Mac](docs/installing-macos.md) or [Installing on Windows](docs/installing-windows.md), then [Getting started](docs/getting-started.md). Once installed, the app finds new versions on this page and installs them for you. See [Updates](docs/updates.md).
 
@@ -71,7 +71,6 @@ Photo Workroom writes metadata into your files. Keep a backup of anything you ca
 - Questions and fixes: [FAQ and troubleshooting](docs/faq.md)
 - Reporting a problem or requesting a feature: [open an issue](../../issues/new/choose) or email [contact+pw@chriscartermedia.com](mailto:contact+pw@chriscartermedia.com). See [Support](SUPPORT.md).
 - Reporting a security problem: [Security policy](SECURITY.md)
-- What changed in each build: [Changelog](CHANGELOG.md)
 - Legal: [Terms of Service and License Agreement](TERMS.md) and [Privacy Policy](PRIVACY.md)
 
 ## License

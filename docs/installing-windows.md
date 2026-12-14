@@ -9,7 +9,7 @@ Photo Workroom installs with a setup wizard. This takes about a minute and does 
 
 ## Install
 
-1. Open the [latest release](../../../releases/latest) and download `Photo-Workroom-2026.12.411-alpha-windows-x64.exe` from the Assets list.
+1. Open the [latest release](../../../releases/latest) and download `Photo-Workroom-2026.12.412-alpha-windows-x64.exe` from the Assets list.
 2. Run the file. The installer is not signed yet, so Windows may show an unknown-publisher warning. Choose **More info**, then **Run anyway**.
 3. If Windows asks who the program is for, choose **Install for me only** to install without administrator rights, or **Install for all users** to install under `Program Files`. The second choice asks for administrator approval.
 4. Read the license, choose **I accept the agreement**, and choose **Next**.

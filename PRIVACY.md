@@ -1,6 +1,6 @@
 # Photo Workroom Privacy Policy
 
-**Effective 10 December 2026**
+**Effective 14 December 2026**
 
 Publisher: Chris Carter Media, Louisville, Kentucky. Contact: contact+pw@chriscartermedia.com
 
@@ -53,7 +53,7 @@ The report is sent with your key as the credential and is stored on our server i
 
 ### Update checks
 
-By default once a day (or weekly, monthly or never, as you set in Settings, and whenever you choose Check for Updates), the Software asks the public Photo Workroom page on GitHub (github.com/ChrisCarter22/Photo-Workroom) for a small update list. GitHub receives your IP address and the request details, including the name and version of the program, and handles them under GitHub's own terms and privacy statement. We do not receive that information. If you accept an update, the Software downloads the installer from GitHub and checks its size, checksum and digital signature. Nothing is installed until you run the installer.
+By default once a day (or weekly, monthly or never, as you set in Settings, and whenever you choose Check for Updates), the Software asks the public Photo Workroom page on GitHub (github.com/ChrisCarter22/Photo-Workroom) for a small update list. GitHub receives your IP address and the request details, including the name and version of the program, and handles them under GitHub's own terms and privacy statement. We do not receive that information. If you choose Update, the Software downloads the changed files from GitHub and checks them against a signed update list before installing them. Nothing is downloaded or installed until you choose Update.
 
 ### Relay service (Host FTP)
 
@@ -61,17 +61,29 @@ If you use Host FTP in its default relay mode, photos pass through our relay at 
 
 - Files in transit. A file is held on the relay's disk, unencrypted, from the moment a camera finishes uploading it until your Software confirms it received it. Then the relay deletes the file and its record immediately. A file that is never collected, and an upload that is interrupted, are deleted after 72 hours by default. We do not open or look at photos in transit.
 - Accounts. For each photographer login you create: the login name, a one-way hash of its password (not the password itself), the photographer name you entered, and a random token that identifies your installation of the Software. The relay does not link the token to your key, although the login names the Software suggests end in four characters taken from your key. These records stay until you delete the login in the Software or we remove it.
+- On your computer. Received files wait in the Software's cache folder until each one is complete. A file still waiting there after 72 hours is moved to the Trash (the Recycle Bin on Windows).
 - Logs. The log records logins, failed logins and bans, uploads, deliveries, expired files and API calls, with times, login names, IP addresses, file names and paths, and sizes. It does not record file contents. The log rolls over at about 10 MB and keeps one earlier file, so older entries are discarded once about 20 MB has built up.
 
 The camera-facing FTP connection is not encrypted, so a login, password or photo can be seen by anyone who can watch the network between the camera and the relay. The connection from the relay to your Software uses HTTPS. In Custom networking mode your own computer runs the FTP server and we do not see that traffic (Agreement section 9).
 
 ### Things you start
 
-The Software contacts other parties only when you use these features. Delivery uploads, and email, go straight from your computer to the FTP, SFTP or Amazon S3 destination, online service or mail server you set up; they do not pass through us, and your use of them is under their own terms and privacy practices. On a Mac, map and place lookups use the services built into macOS; on Windows, map tiles come from OpenFreeMap, which learns your IP address and which map areas you view. Fetching a team roster requests a public web page from that team's or league's website. Voice-memo transcripts, where offered, are made by your operating system's own speech recognition. Syncing a camera's clock talks only to the camera (Agreement section 8.7).
+The Software contacts other parties only when you use these features. Uploads and email go straight from your computer to the destination you set up: an FTP or SFTP server, a Box, Dropbox, Google Drive or PhotoShelter account, or a mail server. They do not pass through us, and your use of those services is under their own terms and privacy practices. For Box, Dropbox, Google Drive and PhotoShelter you sign in on the service's own page in your web browser; the Software never sees that password, and receives only a sign-in token for the account. On a Mac, map and place lookups use the services built into macOS; on Windows, map tiles come from OpenFreeMap, which learns your IP address and which map areas you view. Fetching a team roster requests a public web page from that team's or league's website. Voice-memo transcripts, where offered, are made by your operating system's own speech recognition; on a Mac this runs on the Mac itself when it supports that, and otherwise follows Apple's speech recognition terms. Syncing a camera's clock talks only to the camera (Agreement section 8.7).
+
+### Google Drive
+
+If you connect a Google Drive account, the Software asks Google for one permission only: to see, create and change the files and folders it creates itself (the `drive.file` scope). It cannot see or change anything else in your Drive.
+
+- What it does with that access: it creates folders, uploads the photos you choose to send into them, lists those folders so you can pick a destination, and renames them or moves them to the Drive trash when you ask.
+- Where the data goes: between your computer and Google only. Your Google sign-in token is kept in your operating system's secure credential store. We do not receive the token, your Google account details, or anything from your Drive, and none of it is stored on our servers.
+- What we do not do: Google user data is not transferred to anyone else, not sold, not used for advertising, not used to build or train any model, and not read by any person.
+- How to remove access: open your Google Account, go to the list of third-party apps with access, and remove Photo Workroom. The files already uploaded stay in your Drive until you delete them.
+
+The Software's use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
 ### Kept on your computer only
 
-The Software keeps its settings, library database, thumbnails and other caches, logs, and your license record in your user folders. Passwords and sign-in tokens for services you connect, and the relay's token, are kept in your operating system's secure credential store. We do not receive them. Uninstalling the Software does not delete these; they stay until you delete them.
+Your photos, and the captions and other metadata written into them or into their sidecar files, stay where you keep them. The Software keeps its settings, library database, thumbnails and other caches, logs, and your license record in your user folders. Passwords and sign-in tokens for services you connect, and the relay's token, are kept in your operating system's secure credential store. We do not receive them. Uninstalling the Software does not delete these; they stay until you delete them.
 
 ## What we do not collect
 

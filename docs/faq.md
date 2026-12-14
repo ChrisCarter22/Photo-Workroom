@@ -107,3 +107,6 @@ One report of your operating system, processor (core layout and instruction sets
 
 **Can I turn crash reports off?**
 Not in alpha builds. They send a crash report with the name on your license whether or not you take the survey. There is no setting for it. If that is a problem for you, wait for a later build.
+
+**What does the app send, and to whom?**
+The [Privacy Policy](../PRIVACY.md) lists every connection the app makes and what stays on your computer.

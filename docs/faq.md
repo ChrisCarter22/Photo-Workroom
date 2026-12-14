@@ -78,10 +78,10 @@ Click the photo to see its subject focus score, eye focus score, eyes-open state
 ## Updates
 
 **The update says it was not installed.**
-The message reads "The update was not installed. Photo Workroom is unchanged." followed by the reason. The install was cancelled or the installer could not start. Choose **Check Now** and try again, or install by hand. See [Updates](updates.md#install-an-update-by-hand).
+The message reads "The update was not installed. Photo Workroom is unchanged." followed by the reason. The install was cancelled or the installer could not start. Choose **Help > Check for Updates** and try again, or install by hand. See [Updates](updates.md#install-an-update-by-hand).
 
 **I chose Skip This Version and want it back.**
-Choose **Help > Check for Updates**. A manual check always offers an available update.
+Choose **Help > Check for Updates**. A manual check still shows a skipped version.
 
 ## Settings, cache and data
 

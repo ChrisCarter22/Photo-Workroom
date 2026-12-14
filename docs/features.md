@@ -14,6 +14,7 @@ This page lists what Photo Workroom does, grouped by the job you are doing. For 
 - [Fix dates, files and metadata](#fix-dates-files-and-metadata)
 - [Locations](#locations)
 - [Deliver](#deliver)
+- [Storage](#storage)
 - [Darkroom](#darkroom)
 
 ## Browse and preview
@@ -102,7 +103,7 @@ Ingest, export and other file jobs run as chores. If the app quits during one, t
 
 **Live Ingest** (File > Live Ingest) watches folders, including three levels of subfolders, and moves each photo out as soon as it has fully arrived. A RAW, HEIF, TIFF or video file waits until its size and time stamp have stayed unchanged for a number of seconds you set, 30 by default. A JPEG moves as soon as it ends properly. It can wait for a RAW and JPEG pair so both get the same sequence number. Use it when a camera sends photos by cable or wireless transfer while you shoot.
 
-**Host FTP** (File > Host FTP) lets cameras and phones on your network send photos to your computer. Add a shooter for each photographer. Each gets a login, a generated password and a destination folder, plus a rename template, a metadata template and a sequence counter of their own. Uploads pass through the same pipeline as Live Ingest.
+**Host FTP** (File > Host FTP) lets cameras and phones on your network send photos to your computer. Add a shooter for each photographer. Each gets a login, a generated password and a destination folder, plus a rename template, a metadata template and a sequence counter of their own. Uploads pass through the same pipeline as Live Ingest. Each file waits in the app's cache until it is complete, so nothing half-sent lands in your folder, and a file still waiting after 72 hours is moved to the Trash.
 
 ## Find photos
 
@@ -136,10 +137,15 @@ Each file job shows what it will rewrite before you choose Run.
 Deliver jobs act on the selected photos and run as chores.
 
 - **Export.** Build a web gallery from the Classic, Selections or Scrolling templates or your own, a Basic Gallery, a text or XML list of metadata, or a Google Earth file.
-- **Upload and FTP.** Send to FTP, FTP v6 (IPv6 and FTPS), SFTP and Amazon S3, or to Box, DF Studio, Dropbox, Flickr, PhotoDeck, PhotoShelter, Retouchup, SmugMug and Zenfolio with a web sign-in.
+- **Upload and FTP.** Send to FTP, FTP v6 (IPv6 and FTPS) and SFTP, or sign in to Box, Dropbox, Google Drive or PhotoShelter in your browser. For a web account, choose the destination folder (a gallery on PhotoShelter) from the account's folders, shown in columns as in a file manager, where you can also make, rename and delete folders. Test Connection checks the login before you send. Amazon S3, DF Studio, Flickr, PhotoDeck, SmugMug and Zenfolio are listed but cannot send in this build.
+- **Server Browser.** For FTP, FTP v6 and SFTP, the Server Browser shows this computer and the server side by side, with a message log and a transfer queue. Drag files across to send them either way, make, rename and delete files and folders on both sides, compare the two folders and search the server.
 - **Email.** **Send Photos via Email**.
 - **Save As.** Write JPEG, TIFF, Photoshop PSD or WebP copies. Set quality from 0 to 100, limit file size from 1 to 4096 MB, scale to fit a box, convert to sRGB and sharpen. Only TIFF and PSD hold 16 bits per channel.
 - **Print.** Print contact sheets, or proofs with one photo per page.
+
+## Storage
+
+The Storage tool window shows what takes up the space on a disk or in a folder you choose. Click a disk to measure it: the result is drawn as a ring, with the folder you are looking at in the centre and what is inside it in rings around it, beside lists of the largest items and of space by file type. Go into a folder to look closer, and measure again only when you ask. Add what you no longer need to the Collector and move it all to the Trash in one step. Storage looks only at this computer's disks, and nothing is deleted until you confirm.
 
 ## Darkroom
 
@@ -152,4 +158,4 @@ Darkroom is how the app is laid out and how it looks.
 - **Layouts.** **Window > Layouts > Save Current Layout As** keeps where every tool window is, which are open, their sizes and view modes. Store one as the default, or restore the factory layout.
 - **Themes.** Dark, Medium, Light, or Match the system.
 - **Appearance and accessibility.** In Settings > Appearance & Behavior > Accessibility, under Interface: Frosted glass, Reduce motion, Increase contrast and Control density (Default or Compact).
-- **Hover icons.** Toolbar and tool-window icons animate when the pointer is over them.
+- **Hover icons.** The icons on the side bars animate when the pointer is over them.

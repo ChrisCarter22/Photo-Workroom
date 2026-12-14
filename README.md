@@ -39,15 +39,17 @@ Both installers are step-by-step wizards. Follow [Installing on a Mac](docs/inst
 
 ![The Ingest window](docs/images/ingest.png)
 
-**Receive.** Live Ingest watches folders and files each photo the moment it has fully arrived. Host FTP lets cameras and phones on your network send photos straight to your computer, one login and one folder per photographer.
+**Receive.** Live Ingest watches folders and files each photo the moment it has fully arrived. Host FTP lets cameras and phones on your network send photos straight to your computer, one login and one folder per photographer. Arriving files wait in the app's cache until they are complete, so a half-sent file never appears in your folder.
 
 **Find.** Sort and filter by stars, color class, tag and metadata, and search by file name, caption or keyword. The Organizer searches photos from many folders and drives as one library.
 
 ![The Organizer browsing the shoot by rating](docs/images/organizer.png)
 
-**Deliver.** Export web galleries, metadata lists and Google Earth files. Upload by FTP, SFTP or Amazon S3, or send to services such as Dropbox, SmugMug and Zenfolio. Save resized JPEG, TIFF, PSD or WebP copies. Print contact sheets or proofs, and run a slide show.
+**Deliver.** Upload by FTP or SFTP, or sign in to Box, Dropbox, Google Drive or PhotoShelter and send straight to the account. Pick the destination folder from the account's folders, shown in columns as in a file manager, and test the connection before you send. For FTP and SFTP, the Server Browser shows your computer and the server side by side, so you can send files either way and manage folders on both. Export web galleries, metadata lists and Google Earth files, save resized JPEG, TIFF, PSD or WebP copies, print contact sheets or proofs, and run a slide show.
 
-**Set up your workspace.** Darkroom lays the app out as dockable panels. Save the arrangement as a layout, choose from four themes, and turn on reduced motion, increased contrast or a denser layout.
+**Free up space.** Storage shows what fills a disk as a ring of folders, with lists of the largest files and of space by file type. Collect what you no longer need and move it to the Trash in one step. Nothing is deleted until you confirm.
+
+**Set up your workspace.** Darkroom lays the app out as tool windows that dock in six places around the contact sheet or open as windows of their own. Save the arrangement as a layout, choose the Dark, Medium or Light theme or follow your system, and turn on frosted glass, reduced motion, increased contrast or compact controls. The app checks for new versions and installs them for you, after verifying each download.
 
 ![The contact sheet in the light theme](docs/images/contact-sheet-light.png)
 

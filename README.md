@@ -10,8 +10,8 @@ Open the [latest release](../../releases/latest) and, under **Assets**, download
 
 | Your computer | Download the file whose name | Requires |
 | --- | --- | --- |
-| A Mac | ends in **mac.pkg**: `Photo-Workroom-2026.12.406-alpha-mac.pkg` | macOS 13.4 (Ventura) or later, Apple silicon |
-| A Windows PC | ends in **windows-x64.exe**: `Photo-Workroom-2026.12.406-alpha-windows-x64.exe` | Windows 10 version 22H2 or later, or Windows 11; 64-bit (x64) |
+| A Mac | ends in **mac.pkg**: `Photo-Workroom-2026.12.411-alpha-mac.pkg` | macOS 13.4 (Ventura) or later, Apple silicon |
+| A Windows PC | ends in **windows-x64.exe**: `Photo-Workroom-2026.12.411-alpha-windows-x64.exe` | Windows 10 version 22H2 or later, or Windows 11; 64-bit (x64) |
 
 The other files on the release page are used by the app's own updater; you do not need them. Intel Macs are not supported. Activation and updates need an internet connection.
 
@@ -45,7 +45,7 @@ Both installers are step-by-step wizards. Follow [Installing on a Mac](docs/inst
 
 ![The Organizer browsing the shoot by rating](docs/images/organizer.png)
 
-**Deliver.** Upload by FTP or SFTP, or sign in to Box, Dropbox, Google Drive or PhotoShelter and send straight to the account. Pick the destination folder from the account's folders, shown in columns as in a file manager, and test the connection before you send. For FTP and SFTP, the Server Browser shows your computer and the server side by side, so you can send files either way and manage folders on both. Export web galleries, metadata lists and Google Earth files, save resized JPEG, TIFF, PSD or WebP copies, print contact sheets or proofs, and run a slide show.
+**Deliver.** Upload by FTP or SFTP, or sign in to Dropbox or Google Drive and send straight to the account. Pick the destination folder from the account's folders, shown in columns as in a file manager, and test the connection before you send. Box and PhotoShelter are not available in the Alpha. For FTP and SFTP, the Server Browser shows your computer and the server side by side, so you can send files either way and manage folders on both; open it from the Connection pop-up, with or without a saved connection. Export web galleries, metadata lists and Google Earth files, save resized JPEG, TIFF, PSD or WebP copies, print contact sheets or proofs, and run a slide show.
 
 **Free up space.** Storage shows what fills a disk as a ring of folders, with lists of the largest files and of space by file type. Collect what you no longer need and move it to the Trash in one step. Nothing is deleted until you confirm.
 

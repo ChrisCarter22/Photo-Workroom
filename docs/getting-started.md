@@ -63,7 +63,7 @@ Type a code between slashes to expand it. With `/fcc/` in your Code Replacements
 Select the photos, then choose from the File menu:
 
 - **Export** builds a web gallery, a text or XML list of metadata, or a Google Earth file.
-- **Upload** and **FTP Photos as** send copies to an FTP or SFTP server, or to a Box, Dropbox, Google Drive or PhotoShelter account. Set up the connection once under **File > Delivery Connections**.
+- **Upload** and **FTP Photos as** send copies to an FTP or SFTP server, or to a Dropbox or Google Drive account. Box and PhotoShelter are not available in the Alpha. Set up the connection once under **File > Delivery Connections**.
 - **Save As** writes resized copies as JPEG, TIFF, Photoshop PSD or WebP.
 
 Each job runs as a chore. Choose **Window > Show Chore** to watch progress or stop one. If the app quits during a job, the next launch offers to recover the job or skip it.

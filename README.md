@@ -10,8 +10,8 @@ Open the [latest release](../../releases/latest) and, under **Assets**, download
 
 | Your computer | Download the file whose name | Requires |
 | --- | --- | --- |
-| A Mac | ends in **mac.pkg**: `Photo-Workroom-2026.12.415-alpha-mac.pkg` | macOS 13.4 (Ventura) or later, Apple silicon |
-| A Windows PC | ends in **windows-x64.exe**: `Photo-Workroom-2026.12.415-alpha-windows-x64.exe` | Windows 10 version 22H2 or later, or Windows 11; 64-bit (x64) |
+| A Mac | ends in **mac.pkg**: `Photo-Workroom-2026.12.416-alpha-mac.pkg` | macOS 13.4 (Ventura) or later, Apple silicon |
+| A Windows PC | ends in **windows-x64.exe**: `Photo-Workroom-2026.12.416-alpha-windows-x64.exe` | Windows 10 version 22H2 or later, or Windows 11; 64-bit (x64) |
 
 The other files on the release page are used by the app's own updater; you do not need them. Intel Macs are not supported. Activation and updates need an internet connection.
 
